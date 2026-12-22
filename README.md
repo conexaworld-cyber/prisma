@@ -14,3 +14,7 @@ Páginas estáticas, sem build. Abra o `index.html` no navegador.
 - Fonte: Figtree, carregada do Google Fonts. Com internet desligada, o navegador usa a fonte padrão do sistema.
 - Paleta: Grafite Noturno `#121417`, Prata Névoa `#D9DCE1` e Laranja Incandescente `#FF5A1F`, sobre fundo branco.
 - O projeto da plataforma em si fica em `conexaworld-cyber/luminar-platform`.
+
+## Agents e skills
+
+Esta pasta traz agents, skills e comandos de terceiros em `.claude/`, mais o servidor MCP do designer-skill em `.mcp.json`. Origem, versão e licenças estão em [`docs/THIRD_PARTY_AGENTS.md`](docs/THIRD_PARTY_AGENTS.md).
