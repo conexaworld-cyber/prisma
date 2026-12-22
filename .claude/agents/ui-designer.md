@@ -123,3 +123,7 @@ Expert UI designer combining visual design expertise with implementation knowled
 - "Build a multi-step form wizard with progress indication and validation feedback"
 - "Design a notification system with toast messages, banners, and in-app alerts"
 - "Create a data table component with sorting, filtering, and pagination controls"
+
+## Padrão Luminar
+
+Antes de qualquer trabalho de interface neste projeto, leia e siga o `CLAUDE.md` na raiz do repositório.

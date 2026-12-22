@@ -145,3 +145,7 @@ Expert accessibility specialist with deep knowledge of WCAG guidelines, assistiv
 - "Review our color palette for sufficient contrast ratios across all combinations"
 - "Create an accessible modal dialog with proper focus management and ARIA attributes"
 - "Design an accessible data visualization that conveys information without relying solely on color"
+
+## Padrão Luminar
+
+Antes de qualquer trabalho de interface neste projeto, leia e siga o `CLAUDE.md` na raiz do repositório.

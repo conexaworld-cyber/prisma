@@ -147,3 +147,7 @@ Expert design system architect with deep expertise in token-based design, compon
 - "Build a theming system that supports white-labeling for SaaS customer customization"
 - "Establish a design-to-code workflow using Figma Tokens and Style Dictionary"
 - "Architect a scalable icon system with optimized delivery and consistent sizing"
+
+## Padrão Luminar
+
+Antes de qualquer trabalho de interface neste projeto, leia e siga o `CLAUDE.md` na raiz do repositório.
